@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atrapa el pez | Explorando nuestra identidad afrocolombiana</title>
+<style>
+:root{--navy:#12334a;--blue:#168aad;--aqua:#b8f0e8;--sand:#fff3d6;--coral:#f26b5b;--gold:#ffc857;--ink:#183344;--white:#fff}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#dff7f4 0%,#f7fcf9 48%,#fff4d9 100%);min-height:100vh}
+header{background:linear-gradient(120deg,#12334a,#176b78);color:white;padding:24px 16px 28px;text-align:center}
+header .tag{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;border-radius:99px;padding:6px 12px;font-size:13px;letter-spacing:.4px}
+h1{margin:12px 0 6px;font-size:clamp(28px,5vw,42px)} header p{margin:0 auto;max-width:760px;line-height:1.5}
+main{max-width:950px;margin:22px auto;padding:0 16px 36px}
+.panel{background:#ffffffed;border:1px solid #d5e9e5;border-radius:20px;padding:20px;box-shadow:0 10px 28px #17465b12;margin-bottom:16px}
+.topline{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.pill{background:#e7f7f4;border-radius:99px;padding:8px 13px;font-weight:bold;font-size:14px}
+.progress{height:10px;background:#e5eeee;border-radius:99px;overflow:hidden;margin:14px 0 4px}.bar{height:100%;width:0;background:linear-gradient(90deg,#168aad,#54c6a9);transition:width .3s}
+h2{margin:0 0 8px;color:var(--navy);font-size:23px}.intro{line-height:1.55;margin:8px 0 16px}
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.mission{border:2px solid #dcece8;border-radius:16px;padding:14px;background:#fbfffd}
+.mission .emoji{font-size:30px}.mission h3{margin:7px 0 5px;color:#15556a}.mission p{font-size:14px;line-height:1.4;margin:0}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 17px;font-weight:bold;background:var(--blue);color:white;transition:transform .12s,filter .12s}
+button:hover{filter:brightness(1.07);transform:translateY(-1px)}button:focus-visible,.option:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button.secondary{background:#e8f3f1;color:var(--navy)}button.gold{background:var(--coral)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.question-meta{font-size:13px;color:#52707d;font-weight:bold;text-transform:uppercase;letter-spacing:.5px}
+.question{font-size:21px;line-height:1.4;color:var(--navy);margin:12px 0 18px;font-weight:bold}
+.options{display:grid;gap:10px}.option{width:100%;text-align:left;background:#f4faf8;color:var(--ink);border:2px solid #d9e9e5;padding:14px 15px;border-radius:13px;font-weight:normal;line-height:1.4}
+.option:hover{background:#e9f7f3;border-color:#73bdb0}.option.correct{background:#e3f8e9;border-color:#3ca66b}.option.wrong{background:#fff0ed;border-color:#e27b6c}
+.feedback{margin-top:14px;padding:13px 15px;border-radius:12px;line-height:1.45;display:none}.feedback.show{display:block}.feedback.good{background:#e7f8ed;border:1px solid #a8dfb8}.feedback.bad{background:#fff1ed;border:1px solid #f0b5a9}
+.fishpond{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0}.fish{font-size:27px;filter:grayscale(1);opacity:.35}.fish.caught{filter:none;opacity:1;animation:bob .7s ease}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.result{text-align:center}.bigscore{font-size:44px;color:#168aad;font-weight:bold;margin:6px}
+.small{font-size:13px;color:#59727d;line-height:1.5}
+footer{text-align:center;color:#55717b;padding:0 16px 24px;font-size:13px}
+.hidden{display:none!important}
+@media(max-width:560px){.panel{padding:16px}.question{font-size:19px}.topline{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">AVENTURA DE APRENDIZAJE · CIENCIAS SOCIALES</span>
+  <h1>🐟 ATRAPA EL PEZ</h1>
+  <p><strong>Explorando nuestra identidad afrocolombiana</strong><br>Supera cuatro misiones, responde, piensa y descubre el valor de nuestra diversidad cultural.</p>
+</header>
+<main>
+  <section id="welcome" class="panel">
+    <div class="topline"><span class="pill">🎯 Básica primaria</span><span class="pill">⭐ 4 misiones · 12 retos</span></div>
+    <h2>¡Bienvenido/a, explorador/a!</h2>
+    <p class="intro">En este recorrido ayudarás a recuperar los peces del río del conocimiento. Cada pez representa una pregunta sobre la diversidad cultural, la tradición oral, los relatos y la memoria de la comunidad. Lee con atención, elige una respuesta y descubre por qué es importante.</p>
+    <div class="missions">
+      <div class="mission"><div class="emoji">🌈</div><h3>1. Diversidad cultural</h3><p>Reconoce expresiones y costumbres que enriquecen nuestra identidad.</p></div>
+      <div class="mission"><div class="emoji">🗣️</div><h3>2. Tradición oral</h3><p>Descubre cómo se transmiten historias y saberes de generación en generación.</p></div>
+      <div class="mission"><div class="emoji">📖</div><h3>3. Interpretar relatos</h3><p>Comprende mensajes, personajes y enseñanzas de las historias.</p></div>
+      <div class="mission"><div class="emoji">🤝</div><h3>4. Memoria comunitaria</h3><p>Valora los recuerdos y conocimientos de las familias y la comunidad.</p></div>
+    </div>
+    <div class="actions"><button onclick="startGame()">Comenzar aventura</button></div>
+    <p class="small">Sugerencia para el aula: pueden jugar individualmente, por parejas o en equipos. Si no hay suficientes dispositivos, el docente puede proyectar el juego y resolver los retos con todo el grupo.</p>
+  </section>
+
+  <section id="game" class="panel hidden">
+    <div class="topline">
+      <span id="missionLabel" class="pill">Misión 1 de 4</span>
+      <span class="pill">🐟 Peces atrapados: <span id="score">0</span></span>
+    </div>
+    <div class="progress"><div id="bar" class="bar"></div></div>
+    <div class="fishpond" id="fishpond" aria-label="Peces atrapados"></div>
+    <div class="question-meta" id="questionMeta">Reto 1 de 12</div>
+    <div id="question" class="question"></div>
+    <div id="options" class="options"></div>
+    <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+    <div class="actions">
+      <button id="nextBtn" class="hidden" onclick="nextQuestion()">Siguiente reto →</button>
+      <button class="secondary" onclick="showHint()">💡 Pista</button>
+    </div>
+    <p id="hint" class="small hidden"></p>
+  </section>
+
+  <section id="finish" class="panel result hidden">
+    <div style="font-size:48px">🏆🐟🌊</div>
+    <h2>¡Aventura completada!</h2>
+    <p>Has recorrido las cuatro misiones de <strong>Atrapa el pez</strong>.</p>
+    <div class="bigscore"><span id="finalScore">0</span>/12</div>
+    <p id="message" class="intro"></p>
+    <div class="panel" style="background:#f4faf8;box-shadow:none;text-align:left">
+      <h2 style="font-size:19px">💭 Reflexiona y comparte</h2>
+      <p>1. ¿Qué tradición, relato o costumbre de tu familia o comunidad te gustaría conservar?</p>
+      <p>2. ¿Por qué debemos respetar y valorar las diferentes culturas?</p>
+      <p>3. ¿Qué aprendiste hoy que antes no conocías?</p>
+      <p class="small">Responde oralmente, conversa con tu equipo o escribe tus ideas en el cuaderno.</p>
+    </div>
+    <div class="actions" style="justify-content:center"><button onclick="restart()">Jugar nuevamente</button></div>
+  </section>
+</main>
+<footer>Recurso educativo para promover la identidad, la tradición oral, el diálogo y el respeto por la diversidad cultural.</footer>
+<script>
+const questions = [
+ {mission:"Diversidad cultural",emoji:"🌈",q:"En una comunidad se escuchan diferentes músicas, se preparan comidas tradicionales y se celebran fiestas propias. ¿Qué muestran estas expresiones?",o:["Que todas las personas deben tener las mismas costumbres.","La diversidad cultural de la comunidad.","Que una cultura es mejor que las demás."],a:1,e:"La música, la comida, las celebraciones y otras prácticas expresan la riqueza y diversidad cultural." ,h:"Piensa en las distintas formas de vivir, celebrar y expresarse."},
+ {mission:"Diversidad cultural",emoji:"🌈",q:"En tu escuela hay compañeros con diferentes historias familiares y costumbres. ¿Cuál es la mejor actitud?",o:["Escucharlos y respetar sus diferencias.","Burlarse de las costumbres que no conocemos.","Evitar trabajar con quienes son diferentes."],a:0,e:"Respetar y escuchar a los demás ayuda a convivir y aprender de distintas experiencias.",h:"La convivencia se construye con respeto."},
+ {mission:"Diversidad cultural",emoji:"🌈",q:"Acertijo: No soy una sola voz; tengo muchos ritmos, sabores, lenguas y celebraciones. ¿Qué soy?",o:["La diversidad cultural.","Un uniforme escolar.","Una competencia deportiva."],a:0,e:"¡Correcto! La diversidad cultural reúne distintas expresiones, conocimientos y formas de vida.",h:"La respuesta nombra la variedad de expresiones de una sociedad."},
+ {mission:"Tradición oral",emoji:"🗣️",q:"Una abuela cuenta a sus nietos una leyenda que escuchó de sus padres. ¿Cómo se transmite ese saber?",o:["Por tradición oral.","Únicamente por internet.","Por medio de una fórmula matemática."],a:0,e:"La tradición oral transmite relatos, conocimientos y recuerdos mediante la palabra hablada.",h:"Observa que la historia pasa de una generación a otra al contarla."},
+ {mission:"Tradición oral",emoji:"🗣️",q:"¿Cuál de estas acciones ayuda a conservar la tradición oral?",o:["Interrumpir a quien cuenta una historia.","Escuchar, recordar y compartir los relatos.","Olvidar los relatos de los mayores."],a:1,e:"Escuchar y compartir historias permite que los saberes sigan vivos entre generaciones.",h:"Piensa qué hacemos para que una historia no se pierda."},
+ {mission:"Tradición oral",emoji:"🗣️",q:"Acertijo: Viajo de boca en boca, puedo ser cuento, mito o leyenda y guardo saberes antiguos. ¿Qué soy?",o:["Una tradición oral.","Una señal de tránsito.","Una calculadora."],a:0,e:"¡Muy bien! Los relatos orales conservan conocimientos, valores y memorias.",h:"Soy una forma de transmitir historias usando la palabra."},
+ {mission:"Interpretar relatos",emoji:"📖",q:"Lee: «Cada tarde, Rosa escuchaba a su abuelo narrar cómo se organizaba antes la comunidad para ayudar a sus vecinos». ¿Qué valor destaca el relato?",o:["La solidaridad.","La indiferencia.","El egoísmo."],a:0,e:"La comunidad se organizaba para apoyarse; eso representa solidaridad.",h:"¿Qué actitud aparece cuando los vecinos se ayudan?" },
+ {mission:"Interpretar relatos",emoji:"📖",q:"En un relato, un personaje aprende a respetar una costumbre diferente a la suya. ¿Cuál puede ser la enseñanza?",o:["Debemos rechazar lo desconocido.","Es importante respetar las diferencias culturales.","Solo nuestras costumbres tienen valor."],a:1,e:"El relato invita a reconocer que las diferencias culturales merecen respeto.",h:"Busca la opción que promueve respeto y convivencia."},
+ {mission:"Interpretar relatos",emoji:"📖",q:"Después de leer una historia, ¿qué pregunta ayuda más a comprender su mensaje?",o:["¿Qué enseñanza nos deja y qué parte del relato lo demuestra?","¿Cuántas letras tiene el título?","¿Qué color tenía la hoja?"],a:0,e:"Explicar la enseñanza con evidencias del relato permite interpretar, no solo recordar.",h:"Interpretar es explicar el sentido de una historia usando pistas del texto."},
+ {mission:"Memoria comunitaria",emoji:"🤝",q:"¿Qué es la memoria comunitaria?",o:["Los recuerdos, relatos y saberes que una comunidad conserva y comparte.","Una lista de compras de una persona.","Una noticia que se olvida al día siguiente."],a:0,e:"La memoria comunitaria reúne experiencias y conocimientos que ayudan a comprender la historia de un grupo.",h:"Piensa en los recuerdos que comparte una comunidad."},
+ {mission:"Memoria comunitaria",emoji:"🤝",q:"Un grupo de estudiantes entrevista a personas mayores sobre juegos tradicionales. ¿Para qué puede servir esa actividad?",o:["Para recuperar y valorar saberes de la comunidad.","Para demostrar que los juegos antiguos no importan.","Para evitar escuchar a los mayores."],a:0,e:"Las entrevistas ayudan a conservar conocimientos y reconocer a los mayores como portadores de memoria.",h:"La actividad busca guardar conocimientos que podrían olvidarse."},
+ {mission:"Memoria comunitaria",emoji:"🤝",q:"Reto final: ¿Cuál es una buena manera de cuidar la memoria cultural de tu comunidad?",o:["Registrar relatos con permiso, compartirlos con respeto y aprender de ellos.","Inventar historias y presentarlas como hechos reales.","Burlarse de las prácticas de otras familias."],a:0,e:"¡Excelente! Registrar y compartir con respeto ayuda a preservar la memoria y reconocer a quienes la transmiten.",h:"La mejor opción escucha, respeta y conserva los saberes."}
+];
+let index=0,score=0,answered=false;
+function startGame(){document.getElementById('welcome').classList.add('hidden');document.getElementById('finish').classList.add('hidden');document.getElementById('game').classList.remove('hidden');index=0;score=0;render()}
+function render(){
+ const q=questions[index];answered=false;
+ document.getElementById('missionLabel').textContent=`${q.emoji} Misión ${Math.floor(index/3)+1} de 4: ${q.mission}`;
+ document.getElementById('score').textContent=score;
+ document.getElementById('questionMeta').textContent=`Reto ${index+1} de 12`;
+ document.getElementById('bar').style.width=((index)/questions.length*100)+'%';
+ document.getElementById('question').textContent=q.q;
+ document.getElementById('feedback').className='feedback';document.getElementById('feedback').textContent='';
+ document.getElementById('nextBtn').classList.add('hidden');
+ document.getElementById('hint').classList.add('hidden');
+ const opts=document.getElementById('options');opts.innerHTML='';
+ q.o.forEach((option,i)=>{const b=document.createElement('button');b.className='option';b.textContent=String.fromCharCode(65+i)+'. '+option;b.onclick=()=>choose(i,b);opts.appendChild(b)});
+ const pond=document.getElementById('fishpond');pond.innerHTML='';
+ for(let i=0;i<12;i++){const s=document.createElement('span');s.className='fish'+(i<score?' caught':'');s.textContent='🐟';pond.appendChild(s)}
+}
+function choose(choice,button){
+ if(answered)return;answered=true;
+ const q=questions[index];const buttons=[...document.querySelectorAll('.option')];
+ buttons.forEach((b,i)=>{b.disabled=true;if(i===q.a)b.classList.add('correct')});
+ const fb=document.getElementById('feedback');
+ if(choice===q.a){score++;button.classList.add('correct');fb.className='feedback show good';fb.textContent='¡Muy bien! '+q.e}
+ else{button.classList.add('wrong');fb.className='feedback show bad';fb.textContent='¡Sigue aprendiendo! '+q.e}
+ document.getElementById('score').textContent=score;
+ document.getElementById('nextBtn').classList.remove('hidden');
+}
+function nextQuestion(){index++;if(index>=questions.length){finish()}else{render()}}
+function showHint(){const h=document.getElementById('hint');h.textContent='Pista: '+questions[index].h;h.classList.remove('hidden')}
+function finish(){
+ document.getElementById('game').classList.add('hidden');document.getElementById('finish').classList.remove('hidden');
+ document.getElementById('finalScore').textContent=score;
+ document.getElementById('bar').style.width='100%';
+ let msg=score>=10?'¡Excelente trabajo! Demostraste una gran comprensión de los temas.':score>=7?'¡Buen trabajo! Has avanzado mucho. Revisa las explicaciones y sigue aprendiendo.':'¡Gracias por participar! Cada reto es una oportunidad para aprender. Puedes jugar otra vez y conversar sobre las respuestas.';
+ document.getElementById('message').textContent=msg;
+}
+function restart(){document.getElementById('finish').classList.add('hidden');document.getElementById('welcome').classList.remove('hidden')}
+</script>
+</body>
+</html>
